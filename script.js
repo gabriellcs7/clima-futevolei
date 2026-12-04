@@ -1,11 +1,12 @@
+const clima = {
+    temperatura: 28,
+    vento: 15
+}
+
 const paragrafoTemperatura = document.querySelector("#temperatura")
 
-const temperaturaAtual = 28
-
-paragrafoTemperatura.textContent = `Temperatura: ${temperaturaAtual} °C`
+paragrafoTemperatura.textContent = `Temperatura: ${clima.temperatura} °C`
 
 const paragrafoVento = document.querySelector("#vento")
 
-const velocidadeVento = 15
-
-paragrafoVento.textContent = `Vento: ${velocidadeVento} km/h`
+paragrafoVento.textContent = `Vento: ${clima.vento} km/h`
